@@ -1,2 +1,3 @@
-// Replace this with the URL printed by `npx wrangler deploy`.
-window.CHATBOT_API_URL = "https://replace-me.workers.dev";
+
+// Cloudflare Worker URL
+window.CHATBOT_API_URL = "https://wiawin-chatbot-telegram.itechjkt.workers.dev";
