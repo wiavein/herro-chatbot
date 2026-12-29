@@ -28,6 +28,8 @@
   a { color:var(--accent); }
   .app { background:var(--surface); border:1px solid var(--line); border-radius:8px; padding:1rem 1.1rem; }
   .app-head { display:flex; align-items:center; gap:.8rem; margin-bottom:.4rem; }
+  .app-link { display:flex; align-items:center; gap:.8rem; color:inherit; text-decoration:none; }
+  .app-link:hover h3 { text-decoration:underline; }
   /* Sama dengan tampilan logo di aplikasi: persegi, dipotong dari tengah */
   .app-head img { width:56px; height:56px; object-fit:cover; border-radius:14px; flex:none; }
   .app h3 { margin:0; font-size:1.25rem; }
@@ -41,7 +43,7 @@
   .contact { display:flex; justify-content:center; gap:1rem; margin:0 0 .8rem; }
   .contact a { display:flex; align-items:center; justify-content:center; width:46px; height:46px; border-radius:50%; background:#14213d; color:#fff; }
   .contact a.wa { background:#128c7e; }
-  .contact a.chatbot { background:#2f5d50; }
+  .contact a.chatbot-link { background:#2f5d50; }
   .contact a:hover { opacity:.85; }
   .contact svg { width:24px; height:24px; }
   /* Tombol kecil "Privacy Policy": gradasi hijau, sama dengan tombol About */
@@ -53,7 +55,7 @@
 <body>
 <main>
   <header class="topbar">
-    <a class="home" href="index.html" aria-label="WIAWIN home">
+    <a class="home" href="https://play.google.com/store/apps/developer?id=wiawin" target="_blank" rel="noopener noreferrer" aria-label="WIAWIN on Google Play">
       <img class="logo" src="logo.webp" alt="WIAWIN logo" width="72" height="72">
       <div>
         <h1>WIAWIN</h1>
@@ -65,8 +67,10 @@
   <h2>Applications</h2>
   <div class="app">
     <div class="app-head">
-      <img src="logomm.webp" alt="Mind Memory app logo" width="56" height="56">
-      <h3>Mind Memory</h3>
+      <a class="app-link" href="https://play.google.com/store/apps/details?id=id.my.wiawin.mindmemory" target="_blank" rel="noopener noreferrer" aria-label="Mind Memory on Google Play">
+        <img src="logomm.webp" alt="Mind Memory app logo" width="56" height="56">
+        <h3>Mind Memory</h3>
+      </a>
     </div>
 
     <h4>What is Mind Memory?</h4>
@@ -100,8 +104,10 @@
 
   <div class="app" id="digit-ink">
     <div class="app-head">
-      <img src="digitink.jpeg" alt="Digit Ink app logo" width="56" height="56">
-      <h3>Digit Ink</h3>
+      <a class="app-link" href="https://play.google.com/store/apps/details?id=id.my.wiawin.digitink" target="_blank" rel="noopener noreferrer" aria-label="Digit Ink on Google Play">
+        <img src="digitink.jpeg" alt="Digit Ink app logo" width="56" height="56">
+        <h3>Digit Ink</h3>
+      </a>
     </div>
 
     <h4>App (Bookshelf)</h4>
@@ -143,12 +149,8 @@
       <a class="wa" href="https://wa.me/6285398988289" target="_blank" rel="noopener" aria-label="Chat on WhatsApp" title="Chat on WhatsApp">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 20.5l1.3-4.2a8.5 8.5 0 1 1 3.1 3z"/><path fill="currentColor" stroke="none" d="M10.1 7.4 8.8 8.5c0 3.8 2.9 6.7 6.7 6.7l1.1-1.4-2.3-1.2-.9 1c-1.5-.5-2.8-1.8-3.3-3.3l1-.9z"/></svg>
       </a>
-      <a class="chatbot" href="privacy.html" aria-label="Open chatbot" title="Chatbot WIAWIN">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <path d="M12 3v2.5M9 3h6"/>
-          <rect x="3.5" y="6" width="17" height="14" rx="3"/>
-          <path d="M8 11h.01M16 11h.01M8 15c1.1 1 2.2 1.5 4 1.5s2.9-.5 4-1.5"/>
-        </svg>
+      <a class="chatbot-link" href="https://wiawin.my.id/herro-chatbot/privacy.html" target="_blank" rel="noopener noreferrer" aria-label="Open WIAWIN chatbot" title="Chatbot WIAWIN">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.2v2.1"/><path d="M10.8 2.2h2.4"/><rect x="4.1" y="5.1" width="15.8" height="15.1" rx="5" fill="currentColor" fill-opacity=".12"/><path d="M4.1 10H2.7a1.2 1.2 0 0 0 0 2.4h1.4m15.8-2.4h1.4a1.2 1.2 0 0 1 0 2.4h-1.4"/><path d="M8.1 20.2v1m7.8-1v1"/><rect x="7.1" y="9" width="2.2" height="2.8" rx="1.1" fill="currentColor" stroke="none"/><rect x="14.7" y="9" width="2.2" height="2.8" rx="1.1" fill="currentColor" stroke="none"/><path d="M9 15.1c.8.8 1.8 1.2 3 1.2s2.2-.4 3-1.2"/><path d="M8.2 6.3 7 5.2m8.8 1.1L17 5.2" stroke-opacity=".7"/></svg>
       </a>
     </div>
     © 2026 WIAWIN · www.wiawin.my.id<br>All rights reserved.
